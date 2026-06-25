@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蛋挞派｜蒋安琪个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background: #fff8fc;
+        }
+        /* 顶部导航栏 */
+        .nav-bar {
+            background: #ffe6f2;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 12px 0;
+            font-size: 16px;
+        }
+        .nav-bar a {
+            color: #d668b4;
+            text-decoration: none;
+        }
+        .nav-bar a.active {
+            font-weight: bold;
+            color: #c43b8c;
+            border-bottom: 2px solid #c43b8c;
+        }
+        /* 头部Kitty横幅 */
+        .header-banner {
+            width: 100%;
+            height: 220px;
+            background: #ffe6f2 url("zhaopian/aaa.jpg") center/cover no-repeat;
+            border-bottom: 3px solid #ffb6d9;
+        }
+        /* 内容容器 板块切换 */
+        .section {
+            padding: 30px 8%;
+            display: none;
+        }
+        .section.show {
+            display: block;
+        }
+        .section-title {
+            text-align: center;
+            color: #c43b8c;
+            font-size: 22px;
+            margin-bottom: 25px;
+        }
+        /* 个人介绍板块 */
+        .intro-text {
+            color: #802b5e;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        .kitty-img-row {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        .kitty-img-row img {
+            width: 180px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #ffd0e8;
+        }
+        /* 角色介绍板块 */
+        .role-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+        .role-card {
+            text-align: center;
+        }
+        .role-card img {
+            width: 140px;
+            margin-bottom: 10px;
+        }
+        .role-card p {
+            color: #702450;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        /* 美食板块 */
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+        .food-grid img {
+            width: 100%;
+            border-radius: 8px;
+            height: 220px;
+            object-fit: cover;
+        }
+        /* 学习生活板块 */
+        .study-grid {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 12px;
+        }
+        .study-card {
+            text-align: center;
+        }
+        .study-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 8px;
+        }
+        .study-card span {
+            font-size: 13px;
+            color: #913068;
+        }
+        /* 留言板表单 */
+        .msg-box {
+            width: 400px;
+            margin: 0 auto;
+            background: #ffe6f2;
+            padding: 25px;
+            border: 2px solid #ffadd6;
+            border-radius: 10px;
+        }
+        .msg-box label {
+            display: block;
+            color: #a02f6c;
+            margin: 12px 0 6px;
+            font-size: 14px;
+        }
+        .msg-box input, .msg-box textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ffb6d9;
+            border-radius: 4px;
+            background: #fff;
+        }
+        .msg-box textarea {
+            height: 120px;
+            resize: none;
+        }
+        /* 底部 */
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #ffb6d9;
+            color: #912c64;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <div class="nav-bar">
+        <a href="#" onclick="switchTab('home')">首页</a>
+        <a href="#" onclick="switchTab('intro')" class="active">个人介绍</a>
+        <a href="#" onclick="switchTab('role')">角色介绍</a>
+        <a href="#" onclick="switchTab('food')">美食</a>
+        <a href="#" onclick="switchTab('study')">学习生活</a>
+        <a href="#" onclick="switchTab('message')">留言板</a>
+    </div>
+
+    <!-- 顶部Kitty横幅 -->
+    <div class="header-banner"></div>
+
+    <!-- 1.个人介绍板块 -->
+    <div id="intro" class="section show">
+        <div class="intro-text">
+            <p>姓名 蒋安琪 年龄19 生活在宁静安和坐落于河南的一座小镇拥有温馨幸福的家庭氛围 她性格活泼有趣热爱美食每天都很快活和他的朋友们大家一起逛街游玩、分享美食、举办派对，在平凡日常里发生着无数轻松温暖的小故事，没有复杂的冲突，只有纯真、友善与满满的幸福感。别称：蛋挞派</p>
+        </div>
+        <div class="kitty-img-row">
+            <img src="zhaopian/kitty1.jpg" alt="Kitty棒棒糖">
+            <img src="zhaopian/Kitty2.jpg" alt="天使Kitty">
+            <img src="zhaopian/kitty3.jpg" alt="蛋糕Kitty">
+        </div>
+    </div>
+
+    <!-- 2.角色介绍板块 -->
+    <div id="role" class="section">
+        <div class="role-grid">
+            <div class="role-card">
+                <img src="zhaopian/role-main.jpg" alt="蛋挞派">
+                <p>主角蛋挞派 温柔可爱<br>是个搞笑的女生 诞生2007</p>
+            </div>
+            <div class="role-card">
+                <img src="zhaopian/role-friend.jpg" alt="挚友">
+                <p>蛋挞派的挚友 性格温柔体贴，擅长摄影与绘画，时常陪伴蛋挞派一同探索新鲜事物。</p>
+            </div>
+            <div class="role-card">
+                <img src="zhaopian/role-bro.jpg" alt="弟弟">
+                <p>蛋挞派的弟弟 是个内向腼腆的男孩子 喜欢乐高打游戏是个非常有趣的帅哥</p>
+            </div>
+            <div class="role-card">
+                <img src="zhaopian/role-father.jpg" alt="父亲">
+                <p>蛋挞派的父亲 性格稳重温和，爱好钓鱼 十分疼爱家中的每一位成员</p>
+            </div>
+            <div class="role-card">
+                <img src="zhaopian/role-mom.jpg" alt="母亲">
+                <p>蛋挞派的母亲，温柔贤惠，擅长烘焙各式甜点，将家庭打理得井井有条，善良又暖心。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3.美食板块 -->
+    <div id="food" class="section">
+        <h2 class="section-title">美食篇 可以看出来蛋挞派是个大馋丫头</h2>
+        <div class="food-grid">
+            <img src="zhaopian/food1.jpg" alt="美食1">
+            <img src="zhaopian/food2.jpg" alt="美食2">
+            <img src="zhaopian/food3.jpg" alt="美食3">
+            <img src="zhaopian/food4.jpg" alt="美食4">
+        </div>
+    </div>
+
+    <!-- 4.学习生活板块 -->
+    <div id="study" class="section">
+        <h2 class="section-title">学习生活篇 可以看出生活丰富</h2>
+        <div class="study-grid">
+            <div class="study-card">
+                <img src="zhaopian/s1.jpg" alt="早饭">
+                <span>早饭时刻</span>
+            </div>
+            <div class="study-card">
+                <img src="zhaopian/s2.jpg" alt="上课">
+                <span>坐等上课</span>
+            </div>
+            <div class="study-card">
+                <img src="zhaopian/s3.jpg" alt="课间">
+                <span>课间休息</span>
+            </div>
+            <div class="study-card">
+                <img src="zhaopian/s4.jpg" alt="午饭">
+                <span>午饭吃吃</span>
+            </div>
+            <div class="study-card">
+                <img src="zhaopian/s5.jpg" alt="运动">
+                <span>晚间运动</span>
+            </div>
+            <div class="study-card">
+                <img src="zhaopian/s6.jpg" alt="晚餐">
+                <span>奖励自己一个晚餐</span>
+            </div>
+            <div class="study-card">
+                <img src="zhaopian/s7.jpg" alt="游戏">
+                <span>游戏消磨时间</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5.留言板板块 -->
+    <div id="message" class="section">
+        <h2 class="section-title">给我留言</h2>
+        <div class="msg-box">
+            <label>你的姓名</label>
+            <input type="text" placeholder="请输入你的名字">
+            <label>留言内容</label>
+            <textarea placeholder="请留下你想对我说的话"></textarea>
+        </div>
+    </div>
+
+    <!-- 首页占位板块 -->
+    <div id="home" class="section">
+        <h2 class="section-title">欢迎来到蛋挞派的个人小窝</h2>
+        <p style="text-align:center;color:#913068;font-size:18px;">顶部导航切换查看我的全部日常～</p>
+    </div>
+
+    <!-- 底部 -->
+    <footer>蛋挞派</footer>
+
+    <!-- 切换Tab JS -->
+    <script>
+        function switchTab(tabId) {
+            // 隐藏所有板块
+            document.querySelectorAll(".section").forEach(sec => {
+                sec.classList.remove("show");
+            });
+            // 显示选中板块
+            document.getElementById(tabId).classList.add("show");
+            // 导航激活样式
+            document.querySelectorAll(".nav-bar a").forEach(nav => {
+                nav.classList.remove("active");
+            });
+            event.target.classList.add("active");
+        }
+    </script>
+</body>
+</html>
